@@ -1,4 +1,4 @@
-From b3eab21245c4a68ba46cc4fc9e7c0eb5a6b03a4e Mon Sep 17 00:00:00 2001
+From bf4e5ffa0f5c74bd9ffe7b519b005eceb1c51069 Mon Sep 17 00:00:00 2001
 From: Dmitrii Pichulin <deem@deem.ru>
 Date: Thu, 2 Oct 2025 13:57:57 +0300
 Subject: [PATCH] gostssl-boringssl

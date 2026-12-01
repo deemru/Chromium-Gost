@@ -1,4 +1,4 @@
-From 96b6494aa5914714b96dc533eb58ef20851abf47 Mon Sep 17 00:00:00 2001
+From 5b6b87b23d8f2fb9f728970d165644bff8bfeb21 Mon Sep 17 00:00:00 2001
 From: Dmitrii Pichulin <deem@deem.ru>
 Date: Wed, 13 May 2026 13:13:11 +0300
 Subject: [PATCH] gostssl-chromium
@@ -1386,10 +1386,10 @@ index 78f061c0e10..5dc6d382a1d 100644
  // Enables Renderer AppContainer
  BASE_FEATURE(kRendererAppContainer, base::FEATURE_DISABLED_BY_DEFAULT);
 diff --git a/sandbox/policy/mac/network.sb b/sandbox/policy/mac/network.sb
-index 08904e5047a..d12032c0007 100644
+index fdb62ef4ae8..efbb331c48f 100644
 --- a/sandbox/policy/mac/network.sb
 +++ b/sandbox/policy/mac/network.sb
-@@ -122,3 +122,20 @@
+@@ -129,3 +129,20 @@
    (path "/private/etc/krb5.conf")
    (subpath "/System/Library/KerberosPlugins") ; https://crbug.com/1134449
  )
