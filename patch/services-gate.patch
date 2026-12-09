@@ -1,4 +1,4 @@
-From 5ae93a19d65886cc5758e89f0e37fd0ff05d0c34 Mon Sep 17 00:00:00 2001
+From 3850efccc924aa03fdb4f3bfc21ce01788df475f Mon Sep 17 00:00:00 2001
 From: Dmitrii Pichulin <deem@deem.ru>
 Date: Wed, 13 May 2026 13:13:11 +0300
 Subject: [PATCH] services-gate
@@ -2036,7 +2036,7 @@ index e4eb491c4db..53e962f0079 100644
  
  bool TranslateManager::CanPartiallyTranslateTargetLanguage() {
 diff --git a/net/BUILD.gn b/net/BUILD.gn
-index e344c346f89..9874a99b816 100644
+index 364fda8ea0c..4d609f55afa 100644
 --- a/net/BUILD.gn
 +++ b/net/BUILD.gn
 @@ -1162,6 +1162,8 @@ component("net") {
